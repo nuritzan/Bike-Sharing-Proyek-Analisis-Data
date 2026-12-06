@@ -21,9 +21,10 @@ Understanding these factors is essential for improving **bike availability**, **
 ---
 
 ## 🧠 3. Dataset & Scope
-- **Source:** [Kaggle - Bike Sharing Dataset](https://www.kaggle.com/datasets/lakshmi25npathi/bike-sharing-dataset)  
-- **Size:** 17,379 records  
-- **Features:** Temperature, humidity, wind speed, season, weather, holiday, working day, and rental counts  
+- **Source:** [Kaggle - Bike Sharing Dataset](https://www.kaggle.com/datasets/lakshmi25npathi/bike-sharing-dataset)
+- **Period:** 2011–2012
+- **Tables:** 17,379 hourly observations in `hour.csv` and 731 daily observations in `day.csv`. These describe the same period at different levels of detail.
+- **Variables:** Rental counts, season, weather, day of the week, and working-day status. 
 - **Preprocessing:** Handled missing values, normalized numeric features, and converted date/time columns.
 
 ---
@@ -37,17 +38,19 @@ Understanding these factors is essential for improving **bike availability**, **
 ---
 
 ## 📊 5. Key Findings
-- **Peak Seasons:** Highest bike rental demand occurs in **summer**, lowest in **winter**.  
-- **Weather Impact:** **Clear weather** drives the most rentals, while rain and snow reduce demand significantly.  
-- **User Behavior:** **Registered users** dominate weekdays; **casual users** are more active during weekends.  
-- **Time Patterns:** Peak hours occur during **7–9 AM** and **5–7 PM**, matching commuter periods.  
+- **Year-over-year trend:** Average daily rentals increased from **3,406 in 2011** to **5,600 in 2012**, up about **64%**.
+- **Season:** Using the notebook's season labels, average daily rentals were highest in **fall (5,644)** and lowest in **spring (2,604)**.
+- **Weather:** Clear or partly cloudy days averaged **4,877 rentals**, about **2.7×** the **1,803** recorded per day in light rain or snow.
+- **Working-day status:** Working days averaged **4,585 rentals**, about **6% more** than non-working days (**4,330**).
+- **Day of the week:** Friday had the highest daily average (**4,690**), while Sunday had the lowest (**4,229**).
 
 ---
 
 ## 🚀 6. Results / Output
 - Processed **17,000+ records** and ensured 100% data integrity after cleaning.  
 - Created **5 visualizations** illustrating seasonal and hourly demand trends.  
-- Developed an **interactive Streamlit dashboard** for real-time exploration of usage patterns.  
+- Developed an **interactive Streamlit dashboard** for real-time exploration of usage patterns.
+- Exported the processed daily dataset as `Bike_Sharing.csv`. 
 - Presented findings applicable for **urban transportation planning** and **bike availability optimization**.
 
 ---
